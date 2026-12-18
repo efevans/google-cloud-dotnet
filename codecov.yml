@@ -1,0 +1,15 @@
+codecov:
+  archive:
+    uploads: false
+
+coverage:
+  range: 80..100
+  status:
+    project: off
+    patch: off
+
+comment: false
+
+ignore:
+  - "**/*.g.cs"
+  - "**/Source/V1/SourceContext.cs"
